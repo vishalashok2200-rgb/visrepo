@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Doctor - MediConnect AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>MediConnect AI</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <a href="analysis-result.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Results
+            </a>
+            
+            <h2 style="text-align: center; color: #1e3c72; margin: 2rem 0;">
+                <i class="fas fa-user-md"></i> Book Your Doctor
+            </h2>
+            
+            <!-- Department Selection -->
+            <div id="departmentsView">
+                <h3 style="color: #1e3c72; margin-bottom: 1rem;">Select Department</h3>
+                <div class="departments">
+                    <div class="department-card" data-department="general">
+                        <i class="fas fa-stethoscope"></i>
+                        <h3>General Medicine</h3>
+                        <p>Primary care and general health concerns</p>
+                    </div>
+                    <div class="department-card" data-department="pediatrics">
+                        <i class="fas fa-baby"></i>
+                        <h3>Pediatrics</h3>
+                        <p>Child and adolescent healthcare</p>
+                    </div>
+                    <div class="department-card" data-department="dermatology">
+                        <i class="fas fa-allergies"></i>
+                        <h3>Dermatology</h3>
+                        <p>Skin, hair, and nail conditions</p>
+                    </div>
+                    <div class="department-card" data-department="cardiology">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Cardiology</h3>
+                        <p>Heart and cardiovascular health</p>
+                    </div>
+                    <div class="department-card" data-department="orthopedics">
+                        <i class="fas fa-bone"></i>
+                        <h3>Orthopedics</h3>
+                        <p>Bone and joint health</p>
+                    </div>
+                    <div class="department-card" data-department="neurology">
+                        <i class="fas fa-brain"></i>
+                        <h3>Neurology</h3>
+                        <p>Brain and nervous system disorders</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Doctors List (Initially Hidden) -->
+            <div id="doctorsView" style="display: none;">
+                <div style="display: flex; align-items: center; margin-bottom: 2rem;">
+                    <button id="backToDepartments" class="back-btn" style="margin-right: 1rem;">
+                        <i class="fas fa-arrow-left"></i> Back to Departments
+                    </button>
+                    <h3 id="departmentTitle" style="color: #1e3c72; margin: 0;"></h3>
+                </div>
+                
+                <div class="doctors-list" id="doctorsList">
+                    <!-- Doctors will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2 id="modalTitle" style="color: #1e3c72; margin-bottom: 1rem;">
+                <i class="fas fa-calendar-alt"></i> Book Appointment
+            </h2>
+            
+            <div id="doctorInfo" style="background: #f8f9fa; padding: 1rem; border-radius: 10px; margin-bottom: 2rem;">
+                <!-- Doctor info will be populated by JavaScript -->
+            </div>
+            
+            <div class="booking-calendar">
+                <h3 style="color: #1e3c72; margin-bottom: 1rem;">Select Date</h3>
+                <div class="date-selector" id="dateSelector">
+                    <!-- Dates will be populated by JavaScript -->
+                </div>
+                
+                <h3 style="color: #1e3c72; margin-bottom: 1rem;">Select Time</h3>
+                <div class="time-slots" id="timeSlots">
+                    <!-- Time slots will be populated by JavaScript -->
+                </div>
+                
+                <button class="confirm-btn" id="confirmBooking">
+                    <i class="fas fa-check"></i> Confirm Booking
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MediConnect AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="api-service.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

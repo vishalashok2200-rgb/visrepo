@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed - MediConnect AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>MediConnect AI</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="confirmation-container">
+            <div class="confirmation-card">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check"></i>
+                </div>
+                
+                <h2>Booking Confirmed!</h2>
+                <p style="color: #666; margin-bottom: 2rem;">
+                    Your appointment has been successfully scheduled. You will receive a confirmation email shortly.
+                </p>
+                
+                <div class="booking-details">
+                    <h3><i class="fas fa-calendar-check"></i> Appointment Details</h3>
+                    <div id="bookingDetails">
+                        <!-- Booking details will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <div style="background: #e8f5e8; padding: 1.5rem; border-radius: 10px; margin: 2rem 0; border-left: 4px solid #4CAF50;">
+                    <h4 style="color: #2e7d32; margin-bottom: 1rem;">
+                        <i class="fas fa-info-circle"></i> What to expect:
+                    </h4>
+                    <ul style="color: #2e7d32; margin-left: 1.5rem;">
+                        <li>You'll receive a reminder 24 hours before your appointment</li>
+                        <li>Join the video call 5 minutes before the scheduled time</li>
+                        <li>Have your medical history and current medications ready</li>
+                        <li>Ensure you have a stable internet connection</li>
+                    </ul>
+                </div>
+                
+                <a href="index.html" class="home-btn">
+                    <i class="fas fa-home"></i> Go Back to Home
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MediConnect AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="api-service.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
